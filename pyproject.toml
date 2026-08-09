@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-deep-research"
+version = "0.1.0"
+description = "A multi-agent research pipeline for drafting reports from web sources"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Blu-Rag"}]
+dependencies = [
+  "langchain>=0.3.27",
+  "langchain-core>=0.3.74",
+  "langchain-community>=0.3.27",
+  "langchain-mistralai",
+  "langchain-openrouter>=0.2.6",
+  "langchain-tavily>=0.2.11",
+  "tavily-python>=0.7.11",
+  "beautifulsoup4>=4.13.4",
+  "requests>=2.32.4",
+  "lxml>=6.0.0",
+  "python-dotenv>=1.1.1",
+  "tiktoken>=0.11.0",
+  "pydantic>=2.11.7",
+  "markdown>=3.8.2",
+  "httpx>=0.28.1",
+  "rich>=14.1.0",
+  "docling",
+  "typing-extensions>=4.15.0",
+  "ipykernel"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
